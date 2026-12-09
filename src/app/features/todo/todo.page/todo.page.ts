@@ -6,4 +6,6 @@ import { Component } from '@angular/core';
   styleUrl: './todo.page.css',
   templateUrl: './todo.page.html',
 })
-export class TodoPage {}
+export class TodoPage {
+  todos: string[] = [];
+}
